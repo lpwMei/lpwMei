@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @lpwMei
-- 👀 I’m interested in workhard
+- 👀 I’m interested in compute
 - 🌱 I’m currently learning spingcloud and cv
 - 💞️ I’m looking to collaborate on hardworking
 - 📫 How to reach me lpw.liu@qq.com
